@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thiệp mời Bạn Minh⁺</title>
+<meta name="description" content="Trân trọng kính mời đến dự lễ cưới Văn Tú &amp; Minh Châu · Chủ nhật 06.12.2026 · Nhà hàng Giáo Ly, Phú Vinh, Huế">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Văn Tú &amp; Minh Châu">
+<meta property="og:title" content="Thiệp mời Bạn Minh⁺">
+<meta property="og:description" content="Trân trọng kính mời đến dự lễ cưới Văn Tú &amp; Minh Châu · Chủ nhật 06.12.2026 · Nhà hàng Giáo Ly, Phú Vinh, Huế">
+<meta property="og:url" content="https://tuhuynhmoon.github.io/thiep-cuoi/ban-minh/">
+<meta property="og:image" content="https://tuhuynhmoon.github.io/thiep-cuoi/og/ban-minh.jpg?v=1">
+<meta property="og:image:secure_url" content="https://tuhuynhmoon.github.io/thiep-cuoi/og/ban-minh.jpg?v=1">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="image_src" href="https://tuhuynhmoon.github.io/thiep-cuoi/og/ban-minh.jpg?v=1">
+<script>window.GUEST="Bạn Minh⁺";</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Tinos:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: the couple's own printed set, unchanged, shown one sheet at a time
+   IDEA: the invitation set laid out on the grey studio table, as in the design file
+   PICTURE: the real card images; guest name written on each dotted "Kính mời" line
+   COLOUR and TYPE: grey table #606060, brown #74431a, white; Great Vibes for names, Tinos for UI
+   LAYOUT: envelope first, then cover, main + party side by side, dinner, flap thank-you */
+:root{color-scheme:light;--table:#606060;--brown:#74431a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;-webkit-tap-highlight-color:transparent;background:var(--table);color:#fff;font:16px/1.5 Tinos,"Times New Roman",serif;overflow-x:clip}
+html,body{height:100%}body{overflow:hidden}
+#deck{position:fixed;inset:0;perspective:1400px;touch-action:pan-y}
+.slide{position:absolute;inset:0 0 86px;display:grid;place-items:center;align-content:center;padding:18px 12px 0;opacity:0;visibility:hidden;transform:translateX(70px) rotate(4deg) scale(.96);transition:opacity .7s ease,transform .8s cubic-bezier(.2,.8,.2,1),visibility 0s .8s}
+.slide.on{opacity:1;visibility:visible;transform:none;transition:opacity .7s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+.slide.past{transform:translateX(-90px) rotate(-5deg) scale(.94)}
+.slide .piece{width:min(92vw,var(--mw),calc((100dvh - 210px) * var(--ar)))}
+.slide.plain .piece{width:min(92vw,var(--mw),calc((100dvh - 130px) * var(--ar)))}
+nav{position:fixed;left:0;right:0;bottom:0;height:86px;display:flex;align-items:center;justify-content:center;gap:16px;z-index:5}
+.arrow{width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(255,255,255,.8);background:transparent;color:#fff;font:22px/1 Tinos,serif;cursor:pointer}
+.arrow:disabled{opacity:.3;cursor:default}
+.dots{display:flex;gap:8px}.dots button{width:10px;height:10px;padding:0;border-radius:50%;border:0;background:rgba(255,255,255,.4);cursor:pointer}
+.dots button.on{background:#fff;transform:scale(1.25)}
+.final{text-align:center;display:grid;gap:18px;justify-items:center;width:min(92vw,520px)}
+.final .script{font:400 clamp(40px,10vw,56px)/1.1 "Great Vibes",cursive;margin:0}
+#makerWrap{position:fixed;inset:0;z-index:8;background:rgba(40,40,40,.7);overflow:auto;padding:24px 12px;display:grid;justify-items:center;align-items:start}
+.piece{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;position:relative;container-type:inline-size;width:100%;filter:drop-shadow(0 14px 22px rgba(0,0,0,.28))}
+.piece img{display:block;width:100%;height:auto}
+.name{position:absolute;transform:translateY(-100%);text-align:center;white-space:nowrap;overflow:visible;font-family:"Great Vibes",cursive;line-height:1.2;color:var(--brown);padding:0 1%;word-spacing:.18em;letter-spacing:.01em}
+.n-cover{left:30.8%;width:51%;top:89.2%;font-size:5cqw}
+.n-env{left:26%;width:48%;top:80.6%;font-size:8.6cqw}
+.n-party{left:22.9%;width:54.5%;top:24.9%;font-size:6.2cqw;color:#fff}
+.n-dinner{left:26%;width:48.2%;top:21.5%;font-size:6cqw}
+.acts{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid #fff;color:#fff;background:transparent;text-decoration:none;font:700 15px Tinos,serif;cursor:pointer}
+.btn.fill{background:#fff;color:var(--brown)}
+.btn:focus-visible,textarea:focus-visible{outline:2px solid #e8cfa8;outline-offset:3px}
+.count{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;width:100%;text-align:center}
+.count div{border:1px solid rgba(255,255,255,.45);border-radius:6px;padding:10px 4px}
+.count b{display:block;font:700 clamp(26px,7vw,36px)/1.1 Tinos,serif}
+.count small{font-size:14px;opacity:.85}
+.hint{text-align:center;font-size:15px;opacity:.85;margin:0}
+.maker{width:100%;max-width:640px;background:#fff;color:#3d2410;border-radius:6px;padding:24px}
+.maker h2{font:400 36px "Great Vibes",cursive;color:var(--brown);margin:0 0 8px;text-align:center}
+.maker label{display:block;font-weight:700;margin:12px 0 6px}
+.maker textarea{width:100%;font:16px/1.5 system-ui,sans-serif;padding:10px 12px;border:1px solid #d9c6b3;border-radius:6px}
+.maker .chk{display:flex;gap:10px;align-items:center;min-height:44px}
+.maker .chk input{width:20px;height:20px;accent-color:var(--brown)}
+.maker .btn{border-color:var(--brown);color:var(--brown)}.maker .btn.fill{background:var(--brown);color:#fff}
+.out{margin-top:14px;display:grid;gap:10px}
+.row{border:1px solid #e3d3c2;border-radius:6px;padding:10px 12px;font:14px/1.45 system-ui,sans-serif}
+.row code{display:block;overflow-wrap:anywhere;color:#8a6a4e;margin:4px 0 8px}
+.row .btn{min-height:38px;font-size:13px;padding:0 14px;margin:2px 4px 2px 0}
+.hide{display:none!important}
+#intro{position:fixed;inset:0;z-index:9;overflow:auto;background:var(--table);display:grid;place-items:center;padding:20px;transition:opacity .7s ease,transform .7s ease}
+#intro.open{opacity:0;transform:translateY(-30px);pointer-events:none}
+#intro button{all:unset;cursor:pointer;display:block;width:min(88vw,460px,calc((100dvh - 110px) * .8037))}
+#intro .piece{animation:bob 2.6s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-8px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="intro">
+ <div>
+  <button id="openBtn" aria-label="Mở thiệp cưới">
+   <div class="piece"><img src="/thiep-cuoi/assets/envelope.webp" alt="Phong bì thiệp cưới Văn Tú và Minh Châu"><div class="name n-env gname"></div></div>
+  </button>
+  <p class="hint" style="margin-top:18px">Chạm vào phong bì để mở thiệp</p>
+ </div>
+</div>
+
+<div id="deck" aria-live="polite">
+ <section class="slide plain"><div class="piece" style="--ar:1.4276;--mw:680px"><img src="/thiep-cuoi/assets/cover.webp" alt="Wedding Invitation – Văn Tú & Minh Châu – 06.12.2026"><div class="name n-cover gname"></div></div></section>
+ <section class="slide plain"><div class="piece" style="--ar:.6719;--mw:480px"><img src="/thiep-cuoi/assets/main.webp" alt="Thiệp báo hỷ lễ thành hôn Huỳnh Văn Tú và Hoàng Nữ Minh Châu, 9 giờ Chủ nhật 06/12/2026 tại tư gia nhà trai"></div></section>
+ <section class="slide"><div class="piece" style="--ar:.6783;--mw:480px"><img src="/thiep-cuoi/assets/party.webp" alt="Thiệp mời tiệc cưới tại nhà hàng Giáo Ly, 11 giờ Chủ nhật 06/12/2026"><div class="name n-party gname"></div></div>
+  <div class="acts"><a class="btn fill" target="_blank" rel="noopener" href="https://maps.app.goo.gl/XmNCHMBs5TEHwYe6A">Chỉ đường</a>
+    <a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ti%E1%BB%87c%20c%C6%B0%E1%BB%9Bi%20V%C4%83n%20T%C3%BA%20%26%20Minh%20Ch%C3%A2u&dates=20261206T040000Z/20261206T070000Z&location=Nh%C3%A0%20h%C3%A0ng%20Gi%C3%A1o%20Ly%2C%20FPQX%2BJV6%2C%20Thanh%20D%C6%B0%C6%A1ng%2C%20Ph%C3%BA%20Vinh%2C%20Hu%E1%BA%BF%2C%20Vi%E1%BB%87t%20Nam">Lưu vào lịch</a></div></section>
+ <section class="slide"><div class="final">
+  <p class="script">Văn Tú ♡ Minh Châu</p>
+  <p style="margin:0;font-size:18px;font-style:italic">“Cảm ơn mọi người vì đã trở thành<br>một phần quan trọng trong ngày đặc biệt này”</p>
+  <div class="count">
+   <div><b id="cd">0</b><small>Ngày</small></div><div><b id="ch">0</b><small>Giờ</small></div>
+   <div><b id="cm">0</b><small>Phút</small></div><div><b id="cs">0</b><small>Giây</small></div>
+  </div>
+  <p class="hint" style="margin:0">đến ngày vui 06.12.2026</p>
+  <div id="foot"><button class="btn" id="openMaker">Tạo link mời khách</button></div>
+ </div></section>
+</div>
+<nav><button class="arrow" id="prev" aria-label="Tờ trước">‹</button><div class="dots" id="dots"></div><button class="arrow" id="next" aria-label="Tờ tiếp">›</button></nav>
+
+<div id="makerWrap" class="hide">
+ <section class="maker" id="maker">
+  <h2>Tạo link mời khách</h2>
+  <label for="names">Tên khách mời (mỗi dòng một người)</label>
+  <textarea id="names" rows="5" placeholder="Anh Minh &amp; Chị Lan&#10;Cô Hoa và gia đình"></textarea>
+  <div class="acts" style="justify-content:flex-start">
+   <button class="btn fill" id="make">Tạo link</button>
+   <button class="btn" id="copyAll">Sao chép tất cả</button>
+   <button class="btn" id="closeMaker">Đóng</button>
+  </div>
+  <div class="out" id="out"></div>
+ </section>
+</div>
+
+<script>
+{
+const BASE = location.origin + "/thiep-cuoi/";
+const hex = s => Array.from(new TextEncoder().encode(s)).map(b=>b.toString(16).padStart(2,'0')).join('');
+const unhex = h => { try{ return new TextDecoder().decode(new Uint8Array(h.match(/../g).map(x=>parseInt(x,16)))); }catch(e){ return ''; } };
+const esc = s => s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+function fit(){
+  document.querySelectorAll('.gname').forEach(el => {
+    el.style.fontSize = '';
+    let fs = parseFloat(getComputedStyle(el).fontSize), n = 0;
+    while (el.scrollWidth > el.clientWidth + 1 && fs > 8 && n++ < 40){ fs *= .93; el.style.fontSize = fs + 'px'; }
+  });
+}
+function load(){
+  const m = location.hash.match(/^#([md])-([0-9a-f]+)$/);
+  const name = m ? unhex(m[2]).trim() : (window.GUEST || '');
+  document.querySelectorAll('.gname').forEach(el => el.textContent = name);
+  document.getElementById('foot').classList.toggle('hide', !!name);
+  if (name) document.title = 'Kính mời ' + name;
+  buildDeck();
+  requestAnimationFrame(fit);
+}
+let slides = [], cur = 0, auto = null;
+const dotsEl = document.getElementById('dots');
+function buildDeck(){
+  const all = [...document.querySelectorAll('.slide')];
+  all.forEach(s => s.classList.toggle('hide', s.dataset.skip === '1'));
+  slides = all.filter(s => s.dataset.skip !== '1');
+  dotsEl.innerHTML = slides.map((_,i)=>`<button aria-label="Tờ ${i+1}" data-i="${i}"></button>`).join('');
+  go(Math.min(cur, slides.length-1));
+}
+function go(i){
+  cur = Math.max(0, Math.min(slides.length-1, i));
+  slides.forEach((s,k) => { s.classList.toggle('on', k===cur); s.classList.toggle('past', k<cur); s.setAttribute('aria-hidden', k!==cur); });
+  [...dotsEl.children].forEach((d,k) => d.classList.toggle('on', k===cur));
+  document.getElementById('prev').disabled = cur===0;
+  document.getElementById('next').disabled = cur===slides.length-1;
+}
+const stopAuto = () => { clearInterval(auto); auto = null; };
+const startAuto = () => { stopAuto(); auto = setInterval(() => { if (cur < slides.length-1) go(cur+1); else stopAuto(); }, 6000); };
+document.getElementById('prev').addEventListener('click', () => { stopAuto(); go(cur-1); });
+document.getElementById('next').addEventListener('click', () => { stopAuto(); go(cur+1); });
+dotsEl.addEventListener('click', e => { const b = e.target.closest('button'); if (b){ stopAuto(); go(+b.dataset.i); } });
+addEventListener('keydown', e => { if (e.key==='ArrowRight'){ stopAuto(); go(cur+1); } if (e.key==='ArrowLeft'){ stopAuto(); go(cur-1); } });
+const deck = document.getElementById('deck');
+let sx = null, sy = 0;
+deck.addEventListener('pointerdown', e => { sx = e.clientX; sy = e.clientY; });
+deck.addEventListener('pointerup', e => {
+  if (sx === null) return;
+  const dx = e.clientX - sx, dy = e.clientY - sy; sx = null;
+  if (e.target.closest('a,button')) return;
+  stopAuto();
+  if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) go(cur + (dx < 0 ? 1 : -1));
+  else if (Math.abs(dx) < 8 && Math.abs(dy) < 8 && e.target.closest('.piece')) go(cur+1);
+});
+load();
+addEventListener('hashchange', () => {
+  document.getElementById('makerWrap').classList.add('hide');
+  clearInterval(auto); auto = null; cur = 0; load();
+  const it = document.getElementById('intro'); it.classList.remove('hide','open');
+  requestAnimationFrame(fit);
+});
+const ro = new ResizeObserver(() => fit());
+document.querySelectorAll('.piece').forEach(p => ro.observe(p));
+if (document.fonts) document.fonts.ready.then(fit);
+
+const intro = document.getElementById('intro');
+document.getElementById('openBtn').addEventListener('click', () => {
+  intro.classList.add('open'); setTimeout(() => intro.classList.add('hide'), 800);
+  go(0); startAuto();
+});
+
+const target = new Date('2026-12-06T09:00:00+07:00').getTime();
+const pad = n => String(n).padStart(2,'0');
+function tick(){
+  const d = Math.max(0, target - Date.now())/1000;
+  document.getElementById('cd').textContent = Math.floor(d/86400);
+  document.getElementById('ch').textContent = pad(Math.floor(d%86400/3600));
+  document.getElementById('cm').textContent = pad(Math.floor(d%3600/60));
+  document.getElementById('cs').textContent = pad(Math.floor(d%60));
+}
+tick(); const timer = setInterval(tick, 1000);
+
+const makerWrap = document.getElementById('makerWrap');
+document.getElementById('openMaker').addEventListener('click', () => { stopAuto(); makerWrap.classList.remove('hide'); });
+document.getElementById('closeMaker').addEventListener('click', () => makerWrap.classList.add('hide'));
+
+let items = [];
+const msg = it => `Trân trọng kính mời ${it.name} đến dự lễ cưới của Văn Tú & Minh Châu (06.12.2026). Thiệp mời: ${it.link}`;
+async function copy(text, btn){
+  const t = btn.textContent;
+  try{ await navigator.clipboard.writeText(text); btn.textContent = 'Đã sao chép ✓'; }
+  catch(e){ btn.textContent = 'Không sao chép được, hãy copy thủ công'; }
+  setTimeout(() => btn.textContent = t, 1800);
+}
+document.getElementById('make').addEventListener('click', () => {
+  items = document.getElementById('names').value.split('\n').map(s=>s.trim()).filter(Boolean)
+    .map(name => ({name, hash:'m-' + hex(name)}))
+    .map(it => ({...it, link: BASE + '#' + it.hash}));
+  document.getElementById('out').innerHTML = items.length ? items.map((it,i)=>`<div class="row"><b>${esc(it.name)}</b><code>${esc(it.link)}</code>
+    <button class="btn" data-i="${i}" data-k="link">Copy link</button><button class="btn" data-i="${i}" data-k="msg">Copy lời mời</button><a class="btn" href="#${it.hash}">Xem thử</a></div>`).join('')
+    : '<p class="row">Hãy nhập ít nhất một tên khách mời.</p>';
+});
+document.getElementById('out').addEventListener('click', e => {
+  const b = e.target.closest('button[data-i]'); if (!b) return;
+  const it = items[+b.dataset.i];
+  copy(b.dataset.k === 'msg' ? msg(it) : it.link, b);
+});
+document.getElementById('copyAll').addEventListener('click', e => { if (items.length) copy(items.map(msg).join('\n\n'), e.target); });
+}
+</script>
+</body>
+</html>
